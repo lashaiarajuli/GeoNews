@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/GeoNews/static/css/main.4db68715.css",
+    "main.js": "/GeoNews/static/js/main.4ab45331.js",
+    "static/media/uflebebi.png": "/GeoNews/static/media/uflebebi.428c40a7ddb4ec07df5f.png",
+    "static/media/sanqciebi.png": "/GeoNews/static/media/sanqciebi.ae3ecb81ba999cf335f9.png",
+    "static/media/qselurimagaziebi.png": "/GeoNews/static/media/qselurimagaziebi.d44c8fe95f14eac61d44.png",
+    "static/media/skamerebi.png": "/GeoNews/static/media/skamerebi.b55f8949e4003ddd8210.png",
+    "static/media/xmebi.jpg": "/GeoNews/static/media/xmebi.eb5db97014bc5335519b.jpg",
+    "static/media/mzia.png": "/GeoNews/static/media/mzia.ecd8dd62cdcd38cc21d1.png",
+    "static/media/kavkasia.png": "/GeoNews/static/media/kavkasia.60d3aee3db5c5c74c4cc.png",
+    "static/media/palitra.png": "/GeoNews/static/media/palitra.9317cc2a479e487d13fd.png",
+    "static/media/wisg1.png": "/GeoNews/static/media/wisg1.2d83412b55ad6e7192a0.png",
+    "static/media/logo.png": "/GeoNews/static/media/logo.6e4e55335f3e5e07d1b4.png",
+    "static/media/mtisambebi.jpg": "/GeoNews/static/media/mtisambebi.daa450c093c587efaae1.jpg",
+    "static/media/netgazeti.png": "/GeoNews/static/media/netgazeti.72e4a1e8bd81e3cb1ee1.png",
+    "static/media/batumelebi.jpg": "/GeoNews/static/media/batumelebi.dd5f3e92c365b0178f8e.jpg",
+    "static/media/adjara.jpg": "/GeoNews/static/media/adjara.455568148cec989a4aab.jpg",
+    "static/media/formula.jpg": "/GeoNews/static/media/formula.41ddcd6040b61ff0ae98.jpg",
+    "static/media/gamchirvaloba.png": "/GeoNews/static/media/gamchirvaloba.b596f283f7acf9c38b5d.png",
+    "static/media/saia1.jpg": "/GeoNews/static/media/saia1.14ca52e4fd9df934c00f.jpg",
+    "static/media/ambebi.jpg": "/GeoNews/static/media/ambebi.d0501b95cfecbcfa9024.jpg",
+    "static/media/sazogadoebrivi.png": "/GeoNews/static/media/sazogadoebrivi.fb5e1da4d5ee5642e4f9.png",
+    "static/media/euronews.png": "/GeoNews/static/media/euronews.0ffac5d0f574b5b9b0fe.png",
+    "static/media/mtavari.jpg": "/GeoNews/static/media/mtavari.1d86e175a3f96df98311.jpg",
+    "static/media/imedi.jpg": "/GeoNews/static/media/imedi.1e5bac82ab38b13a799a.jpg",
+    "static/media/interpress.jpg": "/GeoNews/static/media/interpress.ffd0666351bb846b8c94.jpg",
+    "static/media/samoqalaqo-idea.png": "/GeoNews/static/media/samoqalaqo-idea.16ff00eabf20c8683978.png",
+    "static/media/gushagi1.png": "/GeoNews/static/media/gushagi1.156bd5ea3951acb47ce7.png",
+    "index.html": "/GeoNews/index.html",
+    "main.4db68715.css.map": "/GeoNews/static/css/main.4db68715.css.map",
+    "main.4ab45331.js.map": "/GeoNews/static/js/main.4ab45331.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4db68715.css",
+    "static/js/main.4ab45331.js"
+  ]
+}
