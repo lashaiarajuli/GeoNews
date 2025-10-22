@@ -1,0 +1,407 @@
+/* Geo Start ------------------------------------------------------------------------------------------------------- */
+.main {
+    position: relative;
+    width: 90%;
+    margin-top: 100px;
+    max-height: 7000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.geo {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 0 10px 0;
+    overflow: hidden;
+    max-height: 200px;
+}
+
+.geo.expanded {
+    max-height: 10000px;
+    gap: 40px;
+}
+
+.geo-img {
+    display: flex;
+    transition: all 0.7s ease;
+}
+
+.geo-img.expanded {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    row-gap: 50px;
+    column-gap: 25px;
+}
+
+.geo-img .my-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: transparent;
+    width: calc(100% / 7);
+    flex-shrink: 0;
+}
+
+.img-container {
+    position: relative;
+    border: 1px solid gray;
+    padding: 4px;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.6s;
+}
+
+.img-container img {
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.5s;
+    z-index: 2;
+}
+
+.slider-container {
+    max-height: 400px;
+    transition: max-height 0.7s ease;
+}
+
+.geo.expanded .slider-container {
+    max-height: 7000px;
+}
+
+.icons {
+    display: flex;
+    gap: 0;
+    position: absolute;
+    top: 15px;
+    z-index: 1;
+    transition: 0.6s;
+}
+
+.icons a {
+    color: #fff;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.icons .first {
+    font-size: 16px;
+    transition: 1s;
+}
+
+.icons .second {
+    transition: 1s;
+}
+
+.icons .fourth {
+    font-size: 19px;
+    transition: 1s;
+}
+
+.icons .third {
+    transition: 1s;
+}
+
+.icons .first:hover {
+    color: cyan;
+}
+
+.icons .second:hover {
+    color: blue;
+}
+
+.icons .third:hover {
+    color: rgb(236, 8, 182);
+}
+
+.icons .fourth:hover {
+    color: red;
+}
+
+.geo-img .my-div .img-container:hover {
+    display: flex;
+    height: 80px;
+    border-radius: 10px;
+}
+
+.geo-img .my-div .img-container:hover img {
+    border-radius: 10px;
+    margin-top: -60px;
+}
+
+.geo-img .my-div .img-container:hover .icons {
+    position: absolute;
+    top: 55px;
+    gap: 4px;
+}
+
+.geo-img .my-div .h2 {
+    position: relative;
+    font-size: 12px;
+    color: #fff;
+    text-shadow: 0 5px 20px #fff;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.one,
+.two {
+    color: black;
+    font-weight: 900;
+    border: 2px solid black;
+    background-color: gray;
+    margin-top: -90px;
+    width: 40px;
+    height: 40px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.one:hover,
+.two:hover {
+    box-shadow: 0 0 7px yellowgreen;
+    transform: scale(1.1);
+}
+
+.two {
+    position: absolute;
+    right: 0;
+    bottom: 130px;
+}
+
+.one {
+    position: absolute;
+    left: 0;
+    bottom: 130px;
+}
+
+.geo.expanded .button{
+    letter-spacing: -1px;
+}
+/* Geo End ----------------------------------------------------------------------------------------------------------- */
+
+/* ----- Responsive ------------------------------------------------------------------------------------------------- */
+
+
+@media (max-width: 1050px) {
+    .geo-img.expanded {
+        row-gap: 35px;
+        column-gap: 0px;
+    }
+}
+
+@media (max-width: 930px) {
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    }
+    .main{
+        margin-top: 75px;
+    }
+    .img-container {
+
+        width: 65px;
+        height: 65px;
+    }
+    .img-container img {
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        object-fit: cover;
+        object-position: center;
+        transition: 0.5s;
+        z-index: 2;
+    }
+    .geo-img .my-div .img-container:hover {
+        display: flex;
+        height: 60px;
+        border-radius: 10px;
+    }
+    .one,
+    .two {
+        width: 33px;
+        height: 33px;
+        margin-bottom: -7px;
+    }
+    .geo-img .my-div .img-container:hover img {
+        border-radius: 10px;
+        margin-top: -34px;
+    }
+    .geo-img .my-div .img-container:hover .icons {
+        position: absolute;
+        top: 40px;
+        gap: 4px;
+    }
+    .icons a {
+        top: 2px;
+        font-size: 11px;
+    }
+    .icons .first {
+        font-size: 11px;
+    }
+    .icons .fourth {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 800px) {
+    .geo.expanded .button-div{
+        margin-right: 5px; 
+    }
+
+    .geo.expanded .button{
+        letter-spacing: -1px;
+    }
+}
+
+@media (max-width: 805px) {
+    .geo.expanded{
+        gap: 20px;
+    }
+   .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    }
+
+    .one,
+    .two{
+        margin-bottom: -10px;
+    }
+}
+
+
+@media (max-width: 810px) {
+    .img-container {
+        width: 60px;
+        height: 60px;
+    }
+
+    .img-container img {
+        border-radius: 50%;
+        width: 55px;
+        height: 55px;
+        cursor: pointer;
+        object-fit: cover;
+        object-position: center;
+        transition: 0.5s;
+        z-index: 2;
+    }
+}
+
+@media (max-width: 725px) {
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    }
+}
+
+@media (max-width: 680px){
+    .main{
+        margin-top: 55px;
+    }
+
+    .geo-img .my-div{
+        gap: 0;
+    }
+
+    .one,
+    .two{
+        margin-bottom: -15px;
+    }
+}
+
+@media (max-width: 615px) {
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .one,
+    .two {
+        width: 30px;
+        height: 30px;
+    }
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .img-container {
+        width: 65px;
+        height: 65px;
+    }
+    .img-container img {
+    
+        width: 60px;
+        height: 60px;
+    }
+    .icons a {
+        font-size: 11px;
+    }
+    .icons .first {
+        font-size: 11px;
+    }
+    .icons .fourth {
+        font-size: 13px;
+    }
+    .one,
+    .two{
+        width: 25px;
+        height: 25px;
+        margin-bottom: -10px;
+    }
+    
+}
+
+@media (max-width: 450px) {
+    .one,
+    .two {
+        display: none;
+    }
+
+    .main{
+        width: 98%;
+    }
+    .geo{
+        width: 98%;
+    }
+
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+}
+
+@media (max-width: 375px){
+    .geo-img.expanded {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
+
+@media (max-width: 325px){
+    .geo.expanded .h2{
+        
+        font-size: 11px;
+        
+    }
+}
+
+
+
+
+

@@ -1,0 +1,24 @@
+/* დანარჩენი საერთო აქვს Article კომპონენტთან */
+
+.video.div{
+    border-bottom: none;
+    padding-top: 10px;
+}
+
+.video-zipotela{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video.div{
+    margin-top: 0;
+}
+
+
+
+
+
+
+

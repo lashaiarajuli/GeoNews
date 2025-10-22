@@ -1,0 +1,297 @@
+/* AraSamtavrobo Starts -------------------------------------------------------------------------------------------- */
+/* AraSamtavrobo Starts -------------------------------------------------------------------------------------------- */
+/* AraSamtavrobo Starts -------------------------------------------------------------------------------------------- */
+
+.zipotela{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arasamtavrobo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    min-height: 185px;
+    max-height: 140px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.arasamtavrobo.expanded {
+    max-height: 2000px;
+}
+
+.arasamtavrobo.expanded .button{
+    letter-spacing: -1px;
+}
+
+.arasamtavrobo-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    justify-content: space-evenly;
+    gap: 10px;
+    overflow: hidden;
+    transition: 0.9s;
+}
+
+.arasamtavrobo-title {
+    align-self: flex-start;
+    border: 1px solid bisque;
+    border-radius: 8px;
+    padding: 10px;  
+}
+
+.arasamtavrobo-title h1 {
+    font-size: 14px;
+    color: bisque;
+    letter-spacing: 2px;
+    padding: 0;
+}
+
+.arasamtavrobo-div {
+    position: relative;
+    cursor: pointer;
+}
+
+.arasamtavrobo-icons {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: 0.5s;
+    opacity: 0;
+}
+
+.arasamtavrobo-div:hover .arasamtavrobo-icons {
+    opacity: 1;
+    backdrop-filter: blur(5px);
+}
+
+.arasamtavrobo-icons a {
+    color: rgb(248, 5, 45);
+    color: #570211;
+    border: 1px solid rgb(235, 8, 46);
+    border: 1px solid #570211;
+    border-radius: 7px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.arasamtavrobo-icons a:hover {
+    transform: scale(1.2);
+}
+
+/* ყველა ფოტო - Codes */
+.ara-photo {
+    background-color: #fff;
+    border-radius: 10px;
+    object-fit: cover;
+    width: 200px;
+    height: 60px;
+}
+
+/* Photos Individual Codes ------------Photos Individual Codes---------------Photos Individual Codes------------- */
+
+.saia {
+    border: 0.5px solid gray;
+}
+
+.saia a {
+    color: #fff;
+    border: 0.5px solid #fff;
+}
+
+.saxli a {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.gushagi a {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.green {
+    border: 0.5px solid gray;
+}
+
+.green a {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.samoqalaqo-idea {
+    border: 1px solid gray;
+}
+
+.samoqalaqo-idea a {
+    color: #fff;
+}
+
+.idfi {
+    border: 1px solid gray;
+}
+
+.idfi a {
+    color: #fff;
+    border: 1px solid #fff;
+}
+/* Photos Individual Codes End ---------------------------Photos Individual Codes End------------- */
+/* Photos Individual Codes End ---------------------------Photos Individual Codes End------------- */
+
+/* AraSamtavrobo End ---------------------------------------------------------------------------------------------------- */
+
+/*  RESPONSIVE ---------------------------------------------------------------------------------------------------------- */
+
+@media (max-width: 1155px) {
+    .arasamtavrobo{
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 1033px) {
+    .arasamtavrobo{
+        min-height: 250px;
+    }
+
+    .ara-photo{
+        width: 195px;
+        height: 55px;
+    }
+
+    .arasamtavrobo-links{
+        grid-template-columns: repeat(auto-fit, 195px);
+    }
+}
+
+@media (max-width: 1000px) {
+    .arasamtavrobo{
+        min-height: 240px;
+    }
+}
+
+@media (max-width: 930px) {
+    .arasamtavrobo-title h1{
+        letter-spacing: 1px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width: 921px) {
+    .arasamtavrobo{
+        min-height: 315px;
+    }
+}
+
+@media (max-width: 800px) {
+    .arasamtavrobo.expanded .button-div{
+        margin-right: 5px;
+    }
+
+    .arasamtavrobo.expanded .button{
+        letter-spacing: -1px;
+    }
+}
+
+@media (max-width: 750px) {
+    .arasamtavrobo-title {
+        align-self: center;
+    }
+
+    .arasamtavrobo{
+        min-height: 312px;
+    }
+
+}
+
+@media (max-width: 700px){
+    .arasamtavrobo-title h1{
+        letter-spacing: 0.5px;
+    }
+}
+
+@media (max-width: 680px){
+    .arasamtavrobo{
+        min-height: 312px;
+    }
+}
+
+@media (max-width: 619px) {
+    .arasamtavrobo{
+        min-height: 385px;
+    }
+}
+
+@media (max-width: 530px){
+    .arasamtavrobo-links{
+        grid-template-columns: repeat(auto-fit, 172px);
+    }
+
+    .ara-photo{
+        width: 172px;
+        height: 50px;
+    }
+
+    .arasamtavrobo{
+        min-height: 360px;
+    }
+}
+
+@media (max-width: 505px) {
+    .ara-photo{
+        width: 170px;
+        height: 50px;
+    }
+
+    .arasamtavrobo-links{
+        grid-template-columns: repeat(auto-fit, 170px);
+    }
+
+    .arasamtavrobo{
+        min-height: 355px;
+    }
+
+    .arasamtavrobo-title h1{
+        letter-spacing: 0;
+        
+    }
+
+    .arasamtavrobo-title{
+        padding: 8px;
+    }
+    
+}
+
+@media (max-width: 450px) {
+    .zipotela{
+        width: 98%;
+    }
+    .arasamtavrobo{
+        width: 98%;
+        min-height: 360px;
+    }
+}
+
+@media (max-width: 450px) {
+    .arasamtavrobo{
+        min-height: 355px;
+    }
+}
+

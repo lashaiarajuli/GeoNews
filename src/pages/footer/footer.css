@@ -1,0 +1,54 @@
+/* Footer Starts ------------------------------------------------------------------------------------------------------ */
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 3vh;
+    background-color: black;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links>div {
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.links-icons h6,
+.links-icons p {
+    color: #fff;
+}
+
+.links-icons h6 {
+    font-size: 9px;
+}
+
+.links-icons p {
+    cursor: pointer;
+    transition: 0.6s;
+    font-size: 10px;
+}
+
+.links-icons p:hover {
+    color: yellowgreen;
+}
+
+footer h5 {
+    color: #fff;
+    font-size: 12px;
+}
+
+.links-title h5 span {
+    font-size: 8px;
+}
+
+.links-title h1 {
+    font-size: 20px;
+}
